@@ -1,4 +1,6 @@
 # mestre.py
+# rodar com  python master.py --host 127.0.0.1 --port 8000 --workers 127.0.0.1:9001 127.0.0.1:9002
+
 import socket
 import struct
 import json
