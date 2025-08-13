@@ -65,6 +65,6 @@ def serve(host, port):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--host", default="0.0.0.0")
-    parser.add_argument("--port", type=int, default=9000)
+    parser.add_argument("-p", "--port", type=int, default=9003)
     args = parser.parse_args()
     serve(args.host, args.port)
